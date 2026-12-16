@@ -1,0 +1,1895 @@
+{
+ "url": "http://127.0.0.1:8123/merch.html",
+ "at": "2026-12-16T19:00:22.710Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 3,
+   "filled": [
+    0.54,
+    0.82,
+    0.78
+   ],
+   "motion": {
+    "elements": 9,
+    "css": 0,
+    "transitions": 9,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 2200,
+     "screens": 2.4,
+     "words": 191,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 2,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Llévate el acertijo puesto.",
+     "words": 4,
+     "chars": 27,
+     "lines": 2,
+     "size": 120,
+     "vw": 8.3,
+     "font": "Archivo",
+     "weight": 900,
+     "tracking": -0.03,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.78,
+     "top": 136,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Llévate el acertijo puesto.",
+     "words": 4,
+     "lines": 2,
+     "size": 120,
+     "font": "Archivo"
+    },
+    "headings": [
+     {
+      "text": "Llévate el acertijo puesto.",
+      "words": 4,
+      "chars": 27,
+      "lines": 2,
+      "size": 120,
+      "vw": 8.3,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.78,
+      "top": 136,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "UCQH",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 72,
+      "vw": 5,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.88,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.25,
+      "top": 554,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "___",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.25,
+      "top": 554,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "AM",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 72,
+      "vw": 5,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.25,
+      "top": 999,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "hace ___",
+      "words": 2,
+      "chars": 8,
+      "lines": 2,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.25,
+      "top": 999,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Todavía no sale.",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 1583,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "UCQH",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 150,
+      "vw": 10.4,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.8,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 2020,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 7,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 4,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.7,
+       "mono": false
+      },
+      {
+       "family": "Archivo",
+       "share": 0.3,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      22,
+      30,
+      64,
+      72,
+      120,
+      150
+     ],
+     "sizeCount": 12,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 22,
+      "leading": 1.45,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 8.2
+     },
+     "measureChars": 51,
+     "max": {
+      "size": 150,
+      "vw": 10.4,
+      "font": "Archivo",
+      "text": "UCQH"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.03,
+     "centerShare": 0.06,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "$120 · preorden",
+      "above": "AM",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 932
+     },
+     {
+      "text": "$490 · preorden",
+      "above": "hace ___",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 932
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ededea",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.08,
+      "l": 0.92
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ededea",
+       "top": 66,
+       "hsl": {
+        "h": 60,
+        "s": 0.08,
+        "l": 0.92
+       }
+      },
+      {
+       "color": "#1e2bf5",
+       "top": 1443,
+       "hsl": {
+        "h": 236,
+        "s": 0.91,
+        "l": 0.54
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#3a3a37",
+       "share": 0.42
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.19
+      },
+      {
+       "color": "#121213",
+       "share": 0.15
+      },
+      {
+       "color": "#1e2bf5",
+       "share": 0.13
+      },
+      {
+       "color": "#45453f",
+       "share": 0.12
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#1e2bf5"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 1,
+     "radius": "pill",
+     "height": 41,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Déjanos tu idea"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 6,
+     "boxRadius": 20,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 554
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 5,
+     "fixed": true,
+     "height": 66,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "archivo",
+     "inter"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 2200,
+    "margins": {
+     "left": 158,
+     "right": 158
+    },
+    "sections": [
+     {
+      "sel": "header.merch-hero",
+      "tag": "header",
+      "top": 66,
+      "height": 448,
+      "words": 27,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Llévate el acertijo puesto.",
+       "size": 120,
+       "tag": "h1"
+      },
+      "left": 158,
+      "right": 202,
+      "textLeft": 158,
+      "textRight": 202,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.goods",
+      "tag": "section",
+      "top": 514,
+      "height": 928,
+      "words": 113,
+      "media": 0,
+      "middle": 90,
+      "heading": {
+       "text": "UCQH",
+       "size": 72,
+       "tag": "div"
+      },
+      "left": 180,
+      "right": 189,
+      "textLeft": 180,
+      "textRight": 189,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.notify",
+      "tag": "section",
+      "top": 1443,
+      "height": 508,
+      "words": 21,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Todavía no sale.",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 158,
+      "right": 767,
+      "textLeft": 158,
+      "textRight": 767,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 1950,
+      "height": 250,
+      "words": 23,
+      "media": 0,
+      "middle": 429,
+      "heading": {
+       "text": "UCQH",
+       "size": 150,
+       "tag": "div"
+      },
+      "left": 158,
+      "right": 158,
+      "textLeft": 158,
+      "textRight": 158,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Llévate el acertijo puesto.",
+      "size": 120,
+      "top": 136,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 158,
+      "n": 4
+     }
+    ],
+    "leftBlocks": 4,
+    "bodySize": 15,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.13,
+    "voidBox": {
+     "x": 0,
+     "y": 480,
+     "w": 1440,
+     "h": 120
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.74,
+    0.8,
+    0.86,
+    0.8,
+    0.85,
+    0.81
+   ],
+   "motion": {
+    "elements": 9,
+    "css": 0,
+    "transitions": 9,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 5160,
+     "screens": 5,
+     "words": 188,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 2,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Llévate el acertijo puesto.",
+     "words": 4,
+     "chars": 27,
+     "lines": 2,
+     "size": 69.1,
+     "vw": 9,
+     "font": "Archivo",
+     "weight": 900,
+     "tracking": -0.03,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.93,
+     "top": 136,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Llévate el acertijo puesto.",
+     "words": 4,
+     "lines": 2,
+     "size": 69.1,
+     "font": "Archivo"
+    },
+    "headings": [
+     {
+      "text": "Llévate el acertijo puesto.",
+      "words": 4,
+      "chars": 27,
+      "lines": 2,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.93,
+      "top": 136,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "UCQH",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 72,
+      "vw": 9.4,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.88,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.93,
+      "top": 1130,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "___",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 64,
+      "vw": 8.3,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.93,
+      "top": 1817,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "hace ___",
+      "words": 2,
+      "chars": 8,
+      "lines": 2,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.93,
+      "top": 2504,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "AM",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 72,
+      "vw": 9.4,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.93,
+      "top": 3877,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Todavía no sale.",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 5,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.5,
+      "top": 4649,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "UCQH",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 92.2,
+      "vw": 12,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.8,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 5027,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 7,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 4,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.7,
+       "mono": false
+      },
+      {
+       "family": "Archivo",
+       "share": 0.3,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      22,
+      30,
+      38,
+      64,
+      69,
+      72,
+      92
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 18,
+      "leading": 1.45,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 8.2
+     },
+     "measureChars": 62,
+     "max": {
+      "size": 92.2,
+      "vw": 12,
+      "font": "Archivo",
+      "text": "UCQH"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.03,
+     "centerShare": 0.06,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "$490 · preorden",
+      "above": "UCQH",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 1064
+     },
+     {
+      "text": "$890 · preorden",
+      "above": "___",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 1751
+     },
+     {
+      "text": "$120 · preorden",
+      "above": "hace ___",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 2437
+     },
+     {
+      "text": "$350 · preorden",
+      "above": "AM",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 3811
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ededea",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.08,
+      "l": 0.92
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ededea",
+       "top": 66,
+       "hsl": {
+        "h": 60,
+        "s": 0.08,
+        "l": 0.92
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 443,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#121213",
+       "top": 443,
+       "hsl": {
+        "h": 240,
+        "s": 0.03,
+        "l": 0.07
+       }
+      },
+      {
+       "color": "#1e2bf5",
+       "top": 1130,
+       "hsl": {
+        "h": 236,
+        "s": 0.91,
+        "l": 0.54
+       }
+      },
+      {
+       "color": "#e3e3de",
+       "top": 1817,
+       "hsl": {
+        "h": 60,
+        "s": 0.08,
+        "l": 0.88
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#3a3a37",
+       "share": 0.42
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.18
+      },
+      {
+       "color": "#121213",
+       "share": 0.15
+      },
+      {
+       "color": "#1e2bf5",
+       "share": 0.13
+      },
+      {
+       "color": "#45453f",
+       "share": 0.12
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#1e2bf5"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 1,
+     "radius": "pill",
+     "height": 41,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Déjanos tu idea"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 6,
+     "boxRadius": 20,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 66,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "archivo",
+     "inter"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 5160,
+    "margins": {
+     "left": 28,
+     "right": 28
+    },
+    "sections": [
+     {
+      "sel": "header.merch-hero",
+      "tag": "header",
+      "top": 66,
+      "height": 337,
+      "words": 27,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Llévate el acertijo puesto.",
+       "size": 69,
+       "tag": "h1"
+      },
+      "left": 28,
+      "right": 118,
+      "textLeft": 28,
+      "textRight": 118,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.goods",
+      "tag": "section",
+      "top": 403,
+      "height": 4161,
+      "words": 113,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "UCQH",
+       "size": 72,
+       "tag": "div"
+      },
+      "left": 50,
+      "right": 270,
+      "textLeft": 50,
+      "textRight": 270,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.notify",
+      "tag": "section",
+      "top": 4564,
+      "height": 371,
+      "words": 21,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Todavía no sale.",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 28,
+      "right": 289,
+      "textLeft": 28,
+      "textRight": 289,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 4935,
+      "height": 225,
+      "words": 23,
+      "media": 0,
+      "middle": 198,
+      "heading": {
+       "text": "UCQH",
+       "size": 92,
+       "tag": "div"
+      },
+      "left": 28,
+      "right": 28,
+      "textLeft": 28,
+      "textRight": 28,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Llévate el acertijo puesto.",
+      "size": 69,
+      "top": 136,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 28,
+      "n": 4
+     }
+    ],
+    "leftBlocks": 4,
+    "bodySize": 15,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    0.68,
+    0.84,
+    0.79,
+    0.86,
+    0.7
+   ],
+   "motion": {
+    "elements": 9,
+    "css": 0,
+    "transitions": 9,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 3700,
+     "screens": 4.4,
+     "words": 188,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 2,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Llévate el acertijo puesto.",
+     "words": 4,
+     "chars": 27,
+     "lines": 3,
+     "size": 48,
+     "vw": 12.3,
+     "font": "Archivo",
+     "weight": 900,
+     "tracking": -0.03,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.86,
+     "top": 136,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Llévate el acertijo puesto.",
+     "words": 4,
+     "lines": 3,
+     "size": 48,
+     "font": "Archivo"
+    },
+    "headings": [
+     {
+      "text": "UCQH.app",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.5,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 17,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "Llévate el acertijo puesto.",
+      "words": 4,
+      "chars": 27,
+      "lines": 3,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 136,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "UNA COMPAÑÍA QUE HACE ___",
+      "words": 5,
+      "chars": 25,
+      "lines": 4,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.88,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 475,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "UCQH",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 72,
+      "vw": 18.5,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.88,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 898,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "___",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 64,
+      "vw": 16.4,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 1322,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "hace ___",
+      "words": 2,
+      "chars": 8,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 1746,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "AM",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 72,
+      "vw": 18.5,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 2593,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Todavía no sale.",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 3096,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "UCQH",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 60,
+      "vw": 15.4,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.8,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.48,
+      "top": 3467,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 4,
+     "over2Lines": 2,
+     "statements": 0,
+     "centered": 5,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.7,
+       "mono": false
+      },
+      {
+       "family": "Archivo",
+       "share": 0.3,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      22,
+      30,
+      48,
+      60,
+      64,
+      72
+     ],
+     "sizeCount": 12,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 18,
+      "leading": 1.45,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 8.2
+     },
+     "measureChars": 37,
+     "max": {
+      "size": 72,
+      "vw": 18.5,
+      "font": "Archivo",
+      "text": "UCQH"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.03,
+     "centerShare": 0.06,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "$490 · preorden",
+      "above": "UCQH",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 832
+     },
+     {
+      "text": "$890 · preorden",
+      "above": "___",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 1256
+     },
+     {
+      "text": "$120 · preorden",
+      "above": "hace ___",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 1679
+     },
+     {
+      "text": "$350 · preorden",
+      "above": "AM",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 2526
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ededea",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.08,
+      "l": 0.92
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ededea",
+       "top": 66,
+       "hsl": {
+        "h": 60,
+        "s": 0.08,
+        "l": 0.92
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 475,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#1e2bf5",
+       "top": 3016,
+       "hsl": {
+        "h": 236,
+        "s": 0.91,
+        "l": 0.54
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#3a3a37",
+       "share": 0.42
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.18
+      },
+      {
+       "color": "#121213",
+       "share": 0.15
+      },
+      {
+       "color": "#1e2bf5",
+       "share": 0.13
+      },
+      {
+       "color": "#45453f",
+       "share": 0.12
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#1e2bf5"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 1,
+     "radius": "pill",
+     "height": 41,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Déjanos tu idea"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 6,
+     "boxRadius": 20,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 475
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 66,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "archivo",
+     "inter"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 3700,
+    "margins": {
+     "left": 28,
+     "right": 46
+    },
+    "sections": [
+     {
+      "sel": "header.merch-hero",
+      "tag": "header",
+      "top": 66,
+      "height": 369,
+      "words": 27,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Llévate el acertijo puesto.",
+       "size": 48,
+       "tag": "h1"
+      },
+      "left": 28,
+      "right": 38,
+      "textLeft": 28,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.goods",
+      "tag": "section",
+      "top": 435,
+      "height": 2582,
+      "words": 113,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "UCQH",
+       "size": 72,
+       "tag": "div"
+      },
+      "left": 50,
+      "right": 61,
+      "textLeft": 50,
+      "textRight": 61,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.notify",
+      "tag": "section",
+      "top": 3016,
+      "height": 381,
+      "words": 21,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Todavía no sale.",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 28,
+      "right": 58,
+      "textLeft": 28,
+      "textRight": 58,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 3397,
+      "height": 303,
+      "words": 23,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "UCQH",
+       "size": 60,
+       "tag": "div"
+      },
+      "left": 28,
+      "right": 135,
+      "textLeft": 28,
+      "textRight": 135,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Llévate el acertijo puesto.",
+      "size": 48,
+      "top": 136,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 28,
+      "n": 4
+     }
+    ],
+    "leftBlocks": 4,
+    "bodySize": 15,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "2 eyebrow/kicker label(s) above headings: \"$120 · preorden\" above \"AM\"; \"$490 · preorden\" above \"hace ___\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "12 different font sizes (14, 15, 17, 18, 19, 20, 22, 30, 64, 72, 120, 150).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 0 picture(s) on the page (0 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "lopsided",
+   "width": 1440,
+   "message": "A section keeps its content on one side and leaves 767px of the width empty: \"Todavía no sale.\".",
+   "fix": "Fill the other side with what the section has (its picture, a second column, the figure), or defend the void in one sentence."
+  },
+  {
+   "level": "WARN",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Little motion: 9 element(s) moved while the page loaded and scrolled.",
+   "fix": "Give every section an entrance for its parts (not one fade of the whole block) and add one moving picture: a looping clip or a slow move on a photograph."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "2 headline(s) wrap past two lines at 390px: \"Llévate el acertijo puesto.\" → 3 lines (4 words, 48px); \"UNA COMPAÑÍA QUE HACE ___\" → 4 lines (5 words, 22px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "off-centre",
+   "width": 390,
+   "message": "The page sits off-centre: its content comes to 28px from the left edge but only to 46px from the right, at 390px.",
+   "fix": "Give the page one pair of equal margins. Check the wrapper for a max-width without margin-inline: auto, a grid with an empty last column, or padding on one side only. If one side is meant to hold air, it must still be closed by something that reaches the margin (a picture, the navigation's last item, a figure)."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/Users/antoniomendez/Downloads/CLAUDE/UCQH/site/.taste-skill/inspect-merch/desktop-fold.jpg",
+   "pages": [
+    "/Users/antoniomendez/Downloads/CLAUDE/UCQH/site/.taste-skill/inspect-merch/desktop-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/Users/antoniomendez/Downloads/CLAUDE/UCQH/site/.taste-skill/inspect-merch/tablet-fold.jpg",
+   "pages": [
+    "/Users/antoniomendez/Downloads/CLAUDE/UCQH/site/.taste-skill/inspect-merch/tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/Users/antoniomendez/Downloads/CLAUDE/UCQH/site/.taste-skill/inspect-merch/mobile-fold.jpg",
+   "pages": [
+    "/Users/antoniomendez/Downloads/CLAUDE/UCQH/site/.taste-skill/inspect-merch/mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
