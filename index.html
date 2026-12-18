@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UCQH · Una Compañía Que Hace ___</title>
-<meta name="description" content="UCQH hace apps para eso que a nadie le importa y a todos molesta. ¿Por qué no existe una app que resuelva esto? Déjanos tu idea y la ponemos en la fila.">
+<meta name="description" content="Hacemos apps pequeñas para los problemas que todos tienen y nadie resuelve. Mira las que ya existen y déjanos la que falta.">
 <meta property="og:title" content="UCQH · Una Compañía Que Hace ___">
 <meta property="og:description" content="Apps que resuelven la molestia que nadie atiende. Deja tu idea y la ponemos en la fila.">
 <meta property="og:type" content="website">
@@ -96,7 +96,7 @@
   .h-sec{font-size:var(--s-head); font-weight:500; margin-bottom:clamp(40px,6vh,70px); max-width:20ch}
 
   /* intro — staircase statement (<=36px per house rule) */
-  .stair{display:grid; grid-template-columns:1fr 300px; gap:clamp(30px,5vw,60px); align-items:center}
+  .stair{display:grid; grid-template-columns:1fr 360px; gap:clamp(30px,5vw,60px); align-items:center}
   .stair .statement{font-weight:600; font-size:clamp(23px,3.1vw,34px); line-height:1.16; letter-spacing:-.02em}
   .stair .statement .l{display:block}
   .stair .l2{padding-left:8vw; color:var(--muted)}
@@ -105,7 +105,7 @@
   .stair .note{margin-top:38px; color:var(--dim); font-size:var(--s-small); max-width:40ch}
   .stair .cols{display:grid; gap:16px}
   .stair .pw{border-radius:12px; overflow:hidden}
-  .stair .pw svg{width:100%; height:230px}
+  .stair .pw svg{width:100%; height:clamp(240px,33vh,330px)}
 
   /* showcase — lit exhibits */
   .exhibit{display:grid; grid-template-columns:1fr 1fr; gap:clamp(30px,5vw,80px); align-items:center; margin-top:clamp(64px,9vh,110px)}
@@ -209,8 +209,8 @@
     </svg>
 
     <div class="hero-left">
-      <h1 id="heroH">No te decimos<br>qué hacemos.</h1>
-      <p>Lo adivinas al usarla. Hacemos apps para eso que a nadie le importa y a todos molesta. Aquí está lo que ya existe —y el hueco de lo que sigue.</p>
+      <h1 id="heroH">Las apps<br>que faltan.</h1>
+      <p>Problemas chiquitos que todos tenemos y nadie se ha puesto a resolver. Abajo están los que ya son app. El que falta, dínoslo.</p>
       <div class="act">
         <a class="btn" href="#ideas">Deja tu idea</a>
         <a class="btn ghost" href="#apps">Ver las apps</a>
@@ -221,7 +221,7 @@
       <div class="console" data-ui>
         <div class="top"><span class="dot on"></span><span class="dot"></span><span class="dot"></span> &nbsp;consola de ideas</div>
         <div class="body">
-          <p class="lead">Completa el acertijo. Escribe lo que te molesta:</p>
+          <p class="lead">Dinos qué te molesta y completa la frase:</p>
           <div class="riddle">Una Compañía Que Hace <span class="fill" id="fill">Quinielas</span></div>
           <form id="ideaForm" autocomplete="off">
             <input id="ideaInput" type="text" maxlength="40" placeholder="partir una cuenta, recordar algo…" aria-label="Escribe lo que te molesta">
@@ -238,11 +238,11 @@
     <div class="stair">
       <div>
         <p class="statement reveal">
-          <span class="l l1">No presumimos.</span>
-          <span class="l l2">Lo hacemos, lo sueltas.</span>
-          <span class="l l3">Y <span>lo entiendes solo.</span></span>
+          <span class="l l1">Una cosa a la vez.</span>
+          <span class="l l2">La hacemos bien.</span>
+          <span class="l l3">Y seguimos con <span>la que falta.</span></span>
         </p>
-        <p class="note reveal">UCQH. Un acrónimo que se resuelve usando lo que hay dentro.</p>
+        <p class="note reveal">UCQH: Una Compañía Que Hace ___. El hueco lo llenan las apps, una por una. Ninguna resuelve todo; cada una resuelve algo.</p>
       </div>
       <div class="cols reveal">
         <!-- ad-hoc piece: spotlit pedestal with a blank plaque -->
@@ -311,7 +311,7 @@
       <div class="meta reveal">
         <h3>Card</h3>
         <div class="status">en construcción · card.ucqh.app</div>
-        <p>Tu tarjeta de presentación, sin tarjeta. Una pantalla que se comparte con un toque y deja tu contacto guardado antes de que la otra persona termine de saludar.</p>
+        <p>Tu tarjeta de presentación, sin tarjeta. Se comparte con un toque y tu contacto queda guardado del otro lado. Un link que se actualiza solo, en vez de cien tarjetas muertas en un cajón.</p>
         <a class="mlink" href="https://card.ucqh.app" target="_blank" rel="noopener">Ver el avance →</a>
       </div>
     </article>
@@ -329,7 +329,7 @@
       <div class="meta reveal">
         <h3>La que falta</h3>
         <div class="status">la siguiente</div>
-        <p>La próxima pieza sale de alguien que dijo “¿por qué nadie ha hecho esto?”. Puede ser tuya: escríbela en la consola y queda archivada.</p>
+        <p>La próxima sale de una molestia que alguien se animó a escribir. Puede ser la tuya: déjala en la consola de arriba y la archivamos como la siguiente pieza en exhibición.</p>
         <a class="mlink" href="#ideas">Proponer la siguiente →</a>
       </div>
     </article>
@@ -339,10 +339,10 @@
   <section class="wrap" id="como">
     <h2 class="h-sec reveal">Cómo trabajamos</h2>
     <div class="principles">
-      <div class="principle reveal"><h3>Lo hacemos antes de contarlo</h3><p>Nada de teasers ni listas de espera infinitas. Si existe, se usa; si no, todavía no lo contamos.</p></div>
-      <div class="principle reveal"><h3>Una app, un problema</h3><p>No construimos suites. Cada app resuelve una sola molestia y la resuelve completa.</p></div>
-      <div class="principle reveal"><h3>Lo que a nadie importa, a todos molesta</h3><p>Nos interesan los problemas chiquitos y universales, los que das por hecho hasta que algo los quita.</p></div>
-      <div class="principle reveal"><h3>La tecnología no se presume</h3><p>Lo complejo va por dentro. Por fuera: algo que abres y entiendes sin manual.</p></div>
+      <div class="principle reveal"><h3>Primero se hace, luego se cuenta</h3><p>Sin teasers ni lista de espera. Si está en esta página, ya funciona.</p></div>
+      <div class="principle reveal"><h3>Una app, un problema</h3><p>No hacemos suites. Cada app resuelve una sola cosa, y la resuelve completa.</p></div>
+      <div class="principle reveal"><h3>Lo chiquito también cuenta</h3><p>Los problemas que das por hecho hasta que algo los quita. Ahí entramos.</p></div>
+      <div class="principle reveal"><h3>La tecnología va por dentro</h3><p>Lo complicado queda escondido. Por fuera, algo que abres y usas sin manual.</p></div>
     </div>
   </section>
 
@@ -385,7 +385,7 @@
   <!-- ===================== CLOSE ===================== -->
   <section class="wrap close" id="top">
     <h2 class="reveal">¿Por qué no existe<br><span class="b">esa app?</span></h2>
-    <p class="reveal">Esa pregunta es, literalmente, nuestro trabajo. Suéltala y la ponemos en la fila.</p>
+    <p class="reveal">Esa pregunta es nuestro trabajo. Escríbela y la ponemos en la fila.</p>
     <a class="btn reveal" href="#apps" id="toConsole">Ir a la consola</a>
   </section>
 
