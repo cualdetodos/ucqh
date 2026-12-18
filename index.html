@@ -1,168 +1,467 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>UCQH — una compañía que hace ___</title>
-<meta name="description" content="¿Por qué no existe una app que resuelva esto? Nosotros también nos lo preguntamos, y luego la hacemos. Déjanos el problema que nadie ha resuelto.">
-<meta property="og:title" content="UCQH">
-<meta property="og:description" content="¿Por qué no existe una app que resuelva esto? Déjanos la idea.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UCQH · Una Compañía Que Hace ___</title>
+<meta name="description" content="UCQH hace apps para eso que a nadie le importa y a todos molesta. ¿Por qué no existe una app que resuelva esto? Déjanos tu idea y la ponemos en la fila.">
+<meta property="og:title" content="UCQH · Una Compañía Que Hace ___">
+<meta property="og:description" content="Apps que resuelven la molestia que nadie atiende. Deja tu idea y la ponemos en la fila.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ucqh.app/">
+<meta name="claude:search" content="Home del estudio indie de apps UCQH en dirección 'cuarto oscuro': fondo carbón de arriba a abajo con las apps iluminadas como piezas en una galería a oscuras. Ilustraciones ad-hoc dibujadas en código (marcos vacíos, piezas iluminadas, conos de luz) en lugar de fotografías. El acertijo 'Una Compañía Que Hace ___' es el eje; una consola viva deja escribir tu molestia diaria y la archiva como pieza iluminada. Tono misterioso, humor seco. Space Grotesk, acento lima y azul.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css">
-<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.className+=' js';</script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#121214; --bg2:#19191c; --surface:#1f1f23; --surface2:#26262b; --line:#2b2b31;
+    --ink:#f2f1ee; --muted:#adaea8; --dim:#9a9a9f;
+    --lime:#c6f23f; --blue:#6e83ff;
+    --mx:clamp(20px,5vw,72px);
+    --radius:16px;
+    /* tighter type scale — six roles do all the visible work */
+    --s-display:clamp(36px,8.5vw,116px);
+    --s-head:clamp(28px,3.4vw,46px);
+    --s-lead:clamp(20px,1.7vw,27px);
+    --s-body:clamp(16px,1.05vw,18px);
+    --s-small:14px;
+    --s-micro:13px;
+    --ease:cubic-bezier(.2,.7,.2,1);
+  }
+  *{box-sizing:border-box; margin:0; padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg); color:var(--ink);
+    font-family:"Space Grotesk",system-ui,-apple-system,sans-serif;
+    font-weight:400; font-size:var(--s-body); line-height:1.6; -webkit-font-smoothing:antialiased; overflow-x:hidden}
+  .wrap{max-width:1440px; margin-inline:auto; padding-inline:var(--mx)}
+  svg{display:block}
+  a{color:inherit}
+  h1,h2,h3{font-weight:500; letter-spacing:-.03em; line-height:1.02}
+  .reveal{opacity:0; transform:translateY(22px)}
+  .reveal.in{opacity:1; transform:none; transition:opacity .7s var(--ease), transform .7s var(--ease)}
+
+  .mark{position:fixed; top:22px; left:var(--mx); z-index:40; font-weight:700; letter-spacing:.02em; font-size:16px; color:var(--ink); text-decoration:none}
+  .toplink{position:fixed; top:22px; right:var(--mx); z-index:40; font-size:var(--s-small); color:var(--muted); text-decoration:none; transition:color .2s}
+  .toplink:hover{color:var(--ink)}
+
+  .btn{display:inline-block; background:var(--lime); color:#121214; text-decoration:none;
+    font-weight:600; font-size:16px; padding:14px 24px; border-radius:999px; border:0; cursor:pointer;
+    transition:transform .15s var(--ease), filter .15s}
+  .btn:hover{transform:translateY(-2px); filter:brightness(1.05)}
+  .btn:active{transform:translateY(0)}
+  .btn.ghost{background:var(--surface2); color:var(--ink)}
+  .btn.ghost:hover{background:var(--line)}
+
+  /* ================= HERO ================= */
+  header{min-height:100svh; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); position:relative; isolation:isolate}
+  header::before{content:""; position:absolute; inset:0 0 0 50%; background:var(--bg2); z-index:-1}
+  .hero-atmos{position:absolute; top:0; left:50%; width:50%; height:100%; z-index:-1}
+  .hero-left{display:flex; flex-direction:column; justify-content:flex-end;
+    padding:0 clamp(24px,4vw,60px) clamp(44px,8vh,84px) var(--mx)}
+  .hero-left h1{font-size:clamp(40px,5.2vw,76px); line-height:.98; font-weight:500}
+  .hero-left p{margin-top:24px; color:var(--muted); font-size:var(--s-body); max-width:46ch}
+  .hero-left .act{margin-top:32px; display:flex; gap:10px; flex-wrap:wrap}
+
+  .hero-right{display:flex; align-items:center; justify-content:center; padding:96px clamp(24px,4vw,60px) 44px}
+
+  /* light cones breathe (ambient motion inside the illustrations) */
+  @keyframes breathe{from{opacity:.035}to{opacity:.075}}
+  .cone{animation:breathe 6.5s ease-in-out infinite alternate}
+  .cone.slow{animation-duration:8.5s}
+
+  /* live console — interface fragment */
+  .console{width:min(460px,100%); background:var(--surface); border:1px solid var(--line);
+    border-radius:var(--radius); overflow:hidden}
+  .console .top{display:flex; align-items:center; gap:8px; padding:12px 16px; background:var(--surface2); color:var(--dim); font-size:var(--s-micro)}
+  .console .dot{width:9px;height:9px;border-radius:50%;background:#3a3a41}
+  .console .dot.on{background:var(--lime)}
+  .console .body{padding:24px 22px 26px}
+  .console .lead{font-size:var(--s-small); color:var(--muted); margin-bottom:14px}
+  .riddle{font-size:var(--s-lead); font-weight:500; line-height:1.25}
+  .riddle .fill{color:var(--lime); border-bottom:2px solid var(--lime); padding-bottom:2px; transition:color .25s,border-color .25s}
+  .riddle .fill.blue{color:var(--blue); border-color:var(--blue)}
+  .console form{display:flex; gap:8px; margin-top:20px}
+  .console input{flex:1; min-width:0; background:#141417; border:1px solid var(--line); color:var(--ink);
+    font:inherit; font-size:16px; padding:12px 14px; border-radius:10px}
+  .console input::placeholder{color:var(--dim)}
+  .console input:focus{outline:none; border-color:var(--lime)}
+  .console .send{background:var(--lime); color:#121214; border:0; border-radius:10px; padding:0 16px; font-weight:600; cursor:pointer; font-size:16px; transition:filter .15s}
+  .console .send:hover{filter:brightness(1.05)}
+  .console .read{margin-top:18px; font-size:var(--s-micro); color:var(--dim); display:flex; justify-content:space-between}
+  .console .read b{color:var(--muted); font-weight:500}
+
+  /* ================= sections ================= */
+  section{padding-block:clamp(80px,11vh,128px)}
+  .h-sec{font-size:var(--s-head); font-weight:500; margin-bottom:clamp(40px,6vh,70px); max-width:20ch}
+
+  /* intro — staircase statement (<=36px per house rule) */
+  .stair{display:grid; grid-template-columns:1fr 300px; gap:clamp(30px,5vw,60px); align-items:center}
+  .stair .statement{font-weight:600; font-size:clamp(23px,3.1vw,34px); line-height:1.16; letter-spacing:-.02em}
+  .stair .statement .l{display:block}
+  .stair .l2{padding-left:8vw; color:var(--muted)}
+  .stair .l3{padding-left:16vw}
+  .stair .l3 span{color:var(--lime)}
+  .stair .note{margin-top:38px; color:var(--dim); font-size:var(--s-small); max-width:40ch}
+  .stair .cols{display:grid; gap:16px}
+  .stair .pw{border-radius:12px; overflow:hidden}
+  .stair .pw svg{width:100%; height:230px}
+
+  /* showcase — lit exhibits */
+  .exhibit{display:grid; grid-template-columns:1fr 1fr; gap:clamp(30px,5vw,80px); align-items:center; margin-top:clamp(64px,9vh,110px)}
+  .exhibit:first-of-type{margin-top:0}
+  .exhibit.flip .art{order:2}
+  .exhibit .meta h3{font-size:var(--s-head); margin-bottom:10px}
+  .exhibit .meta .status{color:var(--dim); font-size:var(--s-small); margin-bottom:18px}
+  .exhibit .meta .status .live{color:var(--lime)}
+  .exhibit .meta p{color:var(--muted); font-size:var(--s-body); max-width:42ch}
+  .exhibit .meta .mlink{display:inline-flex; margin-top:24px; font-size:var(--s-small); color:var(--ink); text-decoration:underline; text-decoration-color:var(--dim); text-underline-offset:6px; transition:text-decoration-color .2s}
+  .exhibit .meta .mlink:hover{text-decoration-color:var(--lime)}
+  .screen{position:relative; justify-self:center; width:min(320px,82%); aspect-ratio:10/16; border-radius:26px;
+    background:var(--surface); border:1px solid var(--line); padding:18px; overflow:hidden;
+    transition:transform .35s var(--ease)}
+  .exhibit:hover .screen{transform:translateY(-6px)}
+  .screen .st-top{display:flex; justify-content:space-between; color:var(--dim); font-size:12px; margin-bottom:16px}
+  .screen .st-h{font-size:19px; font-weight:600; margin-bottom:4px}
+  .screen .st-sub{color:var(--muted); font-size:var(--s-micro); margin-bottom:18px}
+  .screen .row{display:flex; align-items:center; justify-content:space-between; background:#141417; border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:10px; font-size:14px}
+  .screen .row b{font-weight:600}
+  .screen .pill{font-size:12px; padding:3px 9px; border-radius:999px; background:var(--chip); color:#121214; font-weight:600}
+  .screen .big-num{font-size:46px; font-weight:700; letter-spacing:-.03em; margin:4px 0}
+  .screen .cta-mini{position:absolute; left:18px; right:18px; bottom:18px; text-align:center; background:var(--chip); color:#121214; border-radius:12px; padding:12px; font-weight:600; font-size:14px}
+  .screen .spark{display:flex; align-items:flex-end; gap:6px; height:52px; margin:2px 0 14px}
+  .screen .spark i{flex:1; background:var(--chip); border-radius:3px 3px 0 0; display:block}
+
+  /* principles — filled surfaces, no lines, no eyebrows */
+  .principles{display:grid; gap:14px}
+  @media(min-width:760px){ .principles{grid-template-columns:1fr 1fr} }
+  .principle{background:var(--surface); border-radius:var(--radius); padding:clamp(28px,4vw,44px);
+    transition:background .25s, transform .25s var(--ease)}
+  .principle:hover{background:var(--surface2); transform:translateY(-3px)}
+  .principle h3{font-size:clamp(21px,1.9vw,28px); margin-bottom:12px; font-weight:500}
+  .principle p{color:var(--muted); font-size:var(--s-body); max-width:46ch}
+
+  /* full-bleed atmosphere band */
+  .band{position:relative; min-height:62svh; display:flex; align-items:center; overflow:hidden}
+  .band .band-svg{position:absolute; inset:0; width:100%; height:100%}
+  .band .q{position:relative; font-size:clamp(26px,3.6vw,52px); font-weight:500; line-height:1.08; letter-spacing:-.03em; max-width:22ch}
+  .band .q span{color:var(--lime)}
+
+  /* ideas wall */
+  .wall{display:flex; flex-wrap:wrap; gap:12px; max-width:1000px}
+  .wall span{background:var(--surface); color:var(--muted); border-radius:999px; padding:11px 18px; font-size:var(--s-small);
+    transition:background .2s, color .2s, transform .2s var(--ease)}
+  .wall span:hover{color:var(--ink); transform:translateY(-2px)}
+  .wall span.lit{color:#121214; background:var(--lime)}
+
+  /* close */
+  .close h2{font-size:var(--s-display); font-weight:500; line-height:.95; letter-spacing:-.04em}
+  .close h2 .b{color:var(--blue)}
+  .close p{color:var(--muted); font-size:var(--s-lead); margin:26px 0 32px; max-width:46ch}
+
+  /* footer */
+  footer{position:relative; padding-block:clamp(64px,10vh,96px); overflow:hidden}
+  footer .fbg{position:absolute; inset:0; width:100%; height:100%; z-index:-1}
+  footer .fbig{font-size:clamp(30px,7vw,96px); font-weight:300; letter-spacing:-.03em; line-height:1}
+  footer .fbig b{font-weight:500; color:var(--lime)}
+  footer .frow{display:flex; flex-wrap:wrap; gap:26px; justify-content:space-between; margin-top:44px; color:var(--dim); font-size:var(--s-small)}
+  footer .frow a{color:var(--muted); text-decoration:none; transition:color .2s}
+  footer .frow a:hover{color:var(--ink)}
+  footer .credits{margin-top:26px; color:#7d7d83; font-size:var(--s-micro); max-width:58ch; line-height:1.5}
+
+  @media(max-width:820px){
+    header{grid-template-columns:minmax(0,1fr); min-height:auto}
+    header::before{inset:0 0 56svh 0}
+    .hero-atmos{display:none}
+    .hero-right{order:-1; padding:92px var(--mx) 28px; min-height:56svh}
+    .hero-left{padding:34px var(--mx) 52px; background:var(--bg)}
+    .stair{grid-template-columns:1fr}
+    .stair .cols{grid-template-columns:1fr 1fr}
+    .stair .l2{padding-left:9vw}.stair .l3{padding-left:18vw}
+    .exhibit,.exhibit.flip .art{grid-template-columns:1fr; order:0}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important; transition:none !important; scroll-behavior:auto}
+    .reveal{opacity:1; transform:none}
+  }
+</style>
 </head>
 <body>
+  <a class="mark" href="/">UCQH</a>
+  <a class="toplink" href="#ideas">Deja tu idea</a>
 
-<header class="topbar">
-  <a class="mark" href="index.html">UCQH<b>.app</b></a>
-  <nav>
-    <a href="#apps">Apps</a>
-    <a href="#ideas">Ideas</a>
-    <a href="merch.html">Merch</a>
-    <a href="#cta" class="cta">Déjanos tu idea</a>
-  </nav>
-</header>
+  <!-- ===================== HERO ===================== -->
+  <header>
+    <!-- ad-hoc illustration: a dark gallery wall, empty frames, one lit "___" -->
+    <svg class="hero-atmos" viewBox="0 0 600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect width="600" height="900" fill="#17171a"/>
+      <rect y="770" width="600" height="130" fill="#131316"/>
+      <polygon class="cone" points="361,0 239,0 150,900 450,900" fill="#f2f1ee"/>
+      <!-- dim, empty frames (apps not yet made) -->
+      <g><rect x="64" y="150" width="120" height="152" fill="#1f1f23"/><rect x="80" y="166" width="88" height="120" fill="#121215"/></g>
+      <g><rect x="430" y="476" width="112" height="140" fill="#1f1f23"/><rect x="446" y="492" width="80" height="108" fill="#121215"/></g>
+      <!-- lit centre piece: the blank to fill -->
+      <g><rect x="233" y="296" width="150" height="196" fill="#272730"/><rect x="251" y="314" width="114" height="160" fill="#17171a"/>
+         <rect x="273" y="432" width="70" height="7" fill="#c6f23f"/></g>
+      <!-- pedestal -->
+      <polygon points="276,770 344,770 358,872 262,872" fill="#1c1c20"/>
+    </svg>
 
-<main>
-
-  <!-- HERO -->
-  <section class="hero wrap">
-    <h1 class="reveal">Una compañía que hace <span class="blank" id="blank">apps</span></h1>
-    <div class="subrow reveal d1">
-      Las iniciales lo dicen todo. <span class="chip">una</span><span class="chip">compañía</span><span class="chip">que</span><span class="chip">hace</span> ___ · si lo descifras, ya entendiste.
+    <div class="hero-left">
+      <h1 id="heroH">No te decimos<br>qué hacemos.</h1>
+      <p>Lo adivinas al usarla. Hacemos apps para eso que a nadie le importa y a todos molesta. Aquí está lo que ya existe —y el hueco de lo que sigue.</p>
+      <div class="act">
+        <a class="btn" href="#ideas">Deja tu idea</a>
+        <a class="btn ghost" href="#apps">Ver las apps</a>
+      </div>
     </div>
-    <div class="actions reveal d2">
-      <a href="#cta" class="btn lime">Déjanos tu idea</a>
-      <a href="#apps" class="btn ghost">Ver las apps</a>
+
+    <div class="hero-right">
+      <div class="console" data-ui>
+        <div class="top"><span class="dot on"></span><span class="dot"></span><span class="dot"></span> &nbsp;consola de ideas</div>
+        <div class="body">
+          <p class="lead">Completa el acertijo. Escribe lo que te molesta:</p>
+          <div class="riddle">Una Compañía Que Hace <span class="fill" id="fill">Quinielas</span></div>
+          <form id="ideaForm" autocomplete="off">
+            <input id="ideaInput" type="text" maxlength="40" placeholder="partir una cuenta, recordar algo…" aria-label="Escribe lo que te molesta">
+            <button class="send" type="submit">Archivar</button>
+          </form>
+          <div class="read"><span>piezas en exhibición: <b id="count">2</b></span><span id="clock">·</span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== INTRO — staircase ===================== -->
+  <section class="wrap" id="about">
+    <div class="stair">
+      <div>
+        <p class="statement reveal">
+          <span class="l l1">No presumimos.</span>
+          <span class="l l2">Lo hacemos, lo sueltas.</span>
+          <span class="l l3">Y <span>lo entiendes solo.</span></span>
+        </p>
+        <p class="note reveal">UCQH. Un acrónimo que se resuelve usando lo que hay dentro.</p>
+      </div>
+      <div class="cols reveal">
+        <!-- ad-hoc piece: spotlit pedestal with a blank plaque -->
+        <div class="pw">
+          <svg viewBox="0 0 300 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="300" height="230" fill="#17171a"/>
+            <polygon class="cone" points="171,0 129,0 68,230 232,230" fill="#f2f1ee"/>
+            <polygon points="118,150 182,150 198,212 102,212" fill="#1f1f23"/>
+            <rect x="126" y="116" width="48" height="38" fill="#272730"/>
+            <rect x="137" y="130" width="26" height="6" fill="#c6f23f"/>
+          </svg>
+        </div>
+        <!-- ad-hoc piece: a framed, lit app tile -->
+        <div class="pw">
+          <svg viewBox="0 0 300 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="300" height="230" fill="#17171a"/>
+            <rect x="86" y="42" width="128" height="146" fill="#272730"/>
+            <rect x="100" y="56" width="100" height="118" fill="#121215"/>
+            <rect x="116" y="126" width="13" height="34" fill="#6e83ff"/>
+            <rect x="135" y="106" width="13" height="54" fill="#6e83ff"/>
+            <rect x="154" y="118" width="13" height="42" fill="#6e83ff"/>
+            <rect x="173" y="92"  width="13" height="68" fill="#c6f23f"/>
+          </svg>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- MARQUEE -->
-  <div class="wrap tight" style="padding-top:0">
-    <div class="marq">
-      <div class="track">
-        <span>ojalá existiera una app que…</span><span><b>¿por qué no existe una app que…?</b></span><span>una app, un problema…</span><span>la app que falta…</span><span>ojalá existiera una app que…</span><span><b>¿por qué no existe una app que…?</b></span><span>una app, un problema…</span><span>la app que falta…</span>
+  <!-- ===================== SHOWCASE ===================== -->
+  <section class="wrap" id="apps">
+    <h2 class="h-sec reveal">En exhibición</h2>
+
+    <article class="exhibit">
+      <div class="art reveal">
+        <div class="screen" data-ui style="--chip:var(--blue)">
+          <div class="st-top"><span>Jornada 16</span><span>12 jugando</span></div>
+          <div class="st-h">La porra de la oficina</div>
+          <div class="st-sub">sin el grupo de WhatsApp</div>
+          <div class="spark" aria-hidden="true"><i style="height:42%"></i><i style="height:66%"></i><i style="height:54%"></i><i style="height:88%"></i><i style="height:70%"></i><i style="height:100%"></i></div>
+          <div class="row"><span><b>Tú</b> · 14 pts</span><span class="pill">1º</span></div>
+          <div class="row"><span>Caro · 13 pts</span><span style="color:var(--dim)">2º</span></div>
+          <div class="row"><span>Beto · 11 pts</span><span style="color:var(--dim)">3º</span></div>
+          <div class="cta-mini">Pon tu pronóstico</div>
+        </div>
       </div>
+      <div class="meta reveal">
+        <h3>QuinielApp</h3>
+        <div class="status"><span class="live">● en vivo</span> · quiniel.app</div>
+        <p>La quiniela entre amigos sin la friega de llevar la cuenta a mano. Tú pronosticas; ella suma, ordena y te recuerda quién va ganando.</p>
+        <a class="mlink" href="https://quiniel.app" target="_blank" rel="noopener">Abrir quiniel.app →</a>
+      </div>
+    </article>
+
+    <article class="exhibit flip">
+      <div class="art reveal">
+        <div class="screen" data-ui style="--chip:var(--lime)">
+          <div class="st-top"><span>card</span><span>·</span></div>
+          <div class="big-num">AM</div>
+          <div class="st-sub">Una Compañía Que Hace ___</div>
+          <div class="row"><span>Compartir</span><span class="pill">NFC</span></div>
+          <div class="row"><span>Guardar contacto</span><span style="color:var(--dim)">vCard</span></div>
+          <div class="row"><span>Links</span><span style="color:var(--dim)">3</span></div>
+          <div class="cta-mini">Tócame</div>
+        </div>
+      </div>
+      <div class="meta reveal">
+        <h3>Card</h3>
+        <div class="status">en construcción · card.ucqh.app</div>
+        <p>Tu tarjeta de presentación, sin tarjeta. Una pantalla que se comparte con un toque y deja tu contacto guardado antes de que la otra persona termine de saludar.</p>
+        <a class="mlink" href="https://card.ucqh.app" target="_blank" rel="noopener">Ver el avance →</a>
+      </div>
+    </article>
+
+    <article class="exhibit">
+      <div class="art reveal">
+        <div class="screen" data-ui style="--chip:#34343a">
+          <div class="st-top"><span>vacío</span><span>?</span></div>
+          <div class="st-h" style="color:var(--muted)">Tu molestia aquí</div>
+          <div class="st-sub">la que cuentas y nadie resuelve</div>
+          <div class="row" style="color:var(--dim)"><span>¿por qué no existe una app que…?</span></div>
+          <div class="cta-mini" style="background:var(--surface2);color:var(--muted)">Déjala en la consola ↑</div>
+        </div>
+      </div>
+      <div class="meta reveal">
+        <h3>La que falta</h3>
+        <div class="status">la siguiente</div>
+        <p>La próxima pieza sale de alguien que dijo “¿por qué nadie ha hecho esto?”. Puede ser tuya: escríbela en la consola y queda archivada.</p>
+        <a class="mlink" href="#ideas">Proponer la siguiente →</a>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===================== PRINCIPLES ===================== -->
+  <section class="wrap" id="como">
+    <h2 class="h-sec reveal">Cómo trabajamos</h2>
+    <div class="principles">
+      <div class="principle reveal"><h3>Lo hacemos antes de contarlo</h3><p>Nada de teasers ni listas de espera infinitas. Si existe, se usa; si no, todavía no lo contamos.</p></div>
+      <div class="principle reveal"><h3>Una app, un problema</h3><p>No construimos suites. Cada app resuelve una sola molestia y la resuelve completa.</p></div>
+      <div class="principle reveal"><h3>Lo que a nadie importa, a todos molesta</h3><p>Nos interesan los problemas chiquitos y universales, los que das por hecho hasta que algo los quita.</p></div>
+      <div class="principle reveal"><h3>La tecnología no se presume</h3><p>Lo complejo va por dentro. Por fuera: algo que abres y entiendes sin manual.</p></div>
     </div>
+  </section>
+
+  <!-- ===================== ATMOSPHERE BAND ===================== -->
+  <div class="band">
+    <!-- ad-hoc illustration: a wall of frames, mostly empty, one lit -->
+    <svg class="band-svg" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect width="1600" height="600" fill="#141417"/>
+      <rect y="486" width="1600" height="114" fill="#101013"/>
+      <polygon class="cone slow" points="860,0 740,0 650,600 950,600" fill="#f2f1ee"/>
+      <!-- empty frames -->
+      <g><rect x="150" y="150" width="150" height="190" fill="#1d1d21"/><rect x="170" y="170" width="110" height="150" fill="#121215"/></g>
+      <g><rect x="380" y="200" width="130" height="164" fill="#1d1d21"/><rect x="398" y="218" width="94" height="128" fill="#121215"/></g>
+      <g><rect x="1110" y="190" width="134" height="168" fill="#1d1d21"/><rect x="1128" y="208" width="98" height="132" fill="#121215"/></g>
+      <g><rect x="1330" y="150" width="150" height="190" fill="#1d1d21"/><rect x="1350" y="170" width="110" height="150" fill="#121215"/></g>
+      <!-- lit frame -->
+      <g><rect x="712" y="130" width="176" height="226" fill="#272730"/><rect x="734" y="152" width="132" height="182" fill="#17171a"/>
+         <rect x="762" y="288" width="76" height="8" fill="#c6f23f"/></g>
+    </svg>
+    <div class="wrap"><p class="q reveal">Cosas que deberían ser una app <span>y todavía no lo son.</span></p></div>
   </div>
 
-  <!-- GANCHO -->
-  <section class="sec wrap">
-    <div class="split">
-      <h2 class="say reveal">¿Por qué no existe una app que resuelva esto?</h2>
-      <p class="say-sub reveal d1">Nosotros también nos lo preguntamos. La diferencia es que luego la hacemos.</p>
+  <!-- ===================== IDEAS WALL ===================== -->
+  <section class="wrap" id="ideas">
+    <h2 class="h-sec reveal">El muro de molestias</h2>
+    <div class="wall reveal" id="wall">
+      <span>partir una cuenta justo</span>
+      <span>recordar a quién le toca pagar</span>
+      <span>la porra de la oficina</span>
+      <span>dónde estacioné</span>
+      <span>mi lista del súper compartida</span>
+      <span>cuándo caduca lo del refri</span>
+      <span>a quién ya le pagué</span>
+    </div>
+    <div class="act" style="margin-top:34px">
+      <a class="btn" href="#top" id="jumpConsole">Archivar la mía</a>
     </div>
   </section>
 
-  <!-- APPS -->
-  <section class="sec wrap" id="apps">
-    <h2 class="sec-head reveal">Lo que ya existe.</h2>
-    <div class="apps">
-      <a class="app reveal" href="https://quiniel.app">
-        <span class="lab">quiniel.app</span>
-        <div class="nm">QuinielApp</div>
-        <p class="desc">La quiniela que se organiza, cobra y reparte sola.</p>
-        <div class="screen" data-ui>
-          <div class="row"><b>Jornada 15</b><span class="amt">$1,400</span></div>
-          <div class="row"><b>Luis · pagó</b><span class="amt">$200</span></div>
-          <div class="row"><b>Dani · pendiente</b><span class="amt">—</span></div>
-        </div>
-        <div class="go">Entrar</div>
-      </a>
-      <a class="app reveal d1" href="https://card.ucqh.app">
-        <span class="lab">card.ucqh.app</span>
-        <div class="nm">Card</div>
-        <p class="desc">Tu tarjeta de presentación, pero viva.</p>
-        <div class="screen" data-ui>
-          <div class="vcard"><div class="avatar">AM</div><div><div class="nm2">Tu nombre</div><div class="ro">Lo que haces</div></div></div>
-          <div class="chips"><span class="c">Compartir</span><span class="c">Guardar</span></div>
-        </div>
-        <div class="go">Entrar</div>
-      </a>
-    </div>
+  <!-- ===================== CLOSE ===================== -->
+  <section class="wrap close" id="top">
+    <h2 class="reveal">¿Por qué no existe<br><span class="b">esa app?</span></h2>
+    <p class="reveal">Esa pregunta es, literalmente, nuestro trabajo. Suéltala y la ponemos en la fila.</p>
+    <a class="btn reveal" href="#apps" id="toConsole">Ir a la consola</a>
   </section>
 
-  <!-- MURO DE IDEAS -->
-  <section class="sec wrap" id="ideas">
-    <h2 class="sec-head reveal">El muro de las apps que faltan.</h2>
-    <div class="chipcloud reveal d1">
-      <span class="ichip">Una app que divida la cuenta sin que nadie pelee.</span>
-      <span class="ichip">…que me diga qué cocinar con lo del refri.</span>
-      <span class="ichip">…que cancele las suscripciones que ya no uso.</span>
-      <span class="ichip">…que me recuerde regar según el clima.</span>
-      <span class="ichip">…que reparta el súper entre roomies.</span>
-      <span class="ichip">…que me saque de los grupos de WhatsApp.</span>
-      <span class="ichip">…que avise cuándo bajan de precio los vuelos.</span>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="sec wrap" id="cta">
-    <div class="split">
-      <div>
-        <h2 class="say reveal">¿Cuál es la app que nadie ha hecho?</h2>
-        <p class="say-sub reveal d1" style="margin-top:18px;color:var(--muted)">Déjanos el problema. Si lo resolvemos, te avisamos a ti primero.</p>
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <!-- ad-hoc illustration: a faint grid of empty frames on the dark wall -->
+    <svg class="fbg" viewBox="0 0 1600 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect width="1600" height="500" fill="#121214"/>
+      <g fill="#171719">
+        <rect x="60" y="60" width="92" height="116"/><rect x="220" y="110" width="92" height="116"/>
+        <rect x="380" y="70" width="92" height="116"/><rect x="1140" y="90" width="92" height="116"/>
+        <rect x="1300" y="60" width="92" height="116"/><rect x="1460" y="110" width="92" height="116"/>
+        <rect x="60" y="300" width="92" height="116"/><rect x="1300" y="300" width="92" height="116"/>
+        <rect x="1460" y="340" width="92" height="116"/>
+      </g>
+    </svg>
+    <div class="wrap">
+      <p class="fbig">Una Compañía<br>Que Hace <b>_____</b></p>
+      <div class="frow">
+        <span>UCQH · AM</span>
+        <a href="mailto:hola@ucqh.app">hola@ucqh.app</a>
+        <a href="https://quiniel.app" target="_blank" rel="noopener">quiniel.app</a>
+        <a href="https://card.ucqh.app" target="_blank" rel="noopener">card.ucqh.app</a>
+        <a href="merch.html">merch</a>
+        <span>Lo hacemos antes de contarlo.</span>
       </div>
-      <form class="ideaform reveal d1" id="idea-form" action="mailto:hola@ucqh.app" method="post" enctype="text/plain">
-        <input type="text" name="idea" placeholder="Ojalá existiera una app que…" aria-label="Tu idea" required>
-        <button class="btn lime" type="submit">Mandar</button>
-      </form>
-    </div>
-  </section>
-
-  <!-- CÓMO FUNCIONA -->
-  <section class="sec wrap">
-    <h2 class="sec-head reveal">Cómo funciona.</h2>
-    <div class="steps">
-      <div class="step reveal"><span class="n">primero</span><h3>Nos dejas el problema.</h3><p>Una línea basta. Entre más te moleste, mejor.</p></div>
-      <div class="step reveal d1"><span class="n">luego</span><h3>Lo construimos.</h3><p>Si resuelve algo real, lo hacemos. Sin comité.</p></div>
-      <div class="step reveal d2"><span class="n">al final</span><h3>Te avisamos primero.</h3><p>Antes que a nadie. Sin spam.</p></div>
-    </div>
-  </section>
-
-  <!-- PRINCIPIOS -->
-  <section class="sec wrap">
-    <h2 class="sec-head reveal">En qué creemos.</h2>
-    <div class="prins">
-      <div class="prin reveal">Lo hacemos <b>antes</b> de contarlo.</div>
-      <div class="prin reveal d1">Una app, un problema, resuelto de <b>verdad</b>.</div>
-      <div class="prin reveal">Arreglamos lo que a nadie le importa, pero a todos <b>molesta</b>.</div>
-      <div class="prin reveal d1">La tecnología no se <b>presume</b>. Se usa.</div>
-    </div>
-  </section>
-
-  <!-- AM -->
-  <section class="sec wrap">
-    <div class="split">
-      <h2 class="say reveal">Detrás de todo esto hay alguien.</h2>
-      <div class="amtile reveal d1">AM</div>
-    </div>
-  </section>
-
-  <!-- MERCH -->
-  <section class="sec tight wrap">
-    <div class="merch-in">
-      <h2 class="say reveal" style="max-width:15ch">El merch que vas a querer usar.</h2>
-      <a href="merch.html" class="btn lime reveal d1">Ver el merch</a>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="foot wrap">
-    <div class="wm reveal">UCQH</div>
-    <div class="meta">
-      <span>una compañía que hace ___</span>
-      <a href="https://quiniel.app">quiniel.app</a>
-      <a href="https://card.ucqh.app">card.ucqh.app</a>
-      <a href="merch.html">merch</a>
-      <span>© 2026 · las iniciales, por si no lo notaste.</span>
+      <p class="credits">Ilustraciones dibujadas en código (ad-hoc), en la paleta de UCQH. Las pantallas de las apps están dibujadas; sustituir por capturas reales de QuinielApp y Card.</p>
     </div>
   </footer>
 
-</main>
+<script>
+  // clock readout (control reads real state)
+  const clock=document.getElementById('clock');
+  function tick(){ const d=new Date(); clock.textContent=d.toLocaleTimeString('es-MX',{hour:'2-digit',minute:'2-digit'}); }
+  tick(); setInterval(tick,1000);
 
-<script src="assets/app.js" defer></script>
+  // riddle cycles until the visitor writes
+  const fill=document.getElementById('fill');
+  const cycle=[['Quinielas',false],['Tarjetas',true],['Listas',false],['Recordatorios',true]];
+  let ci=0, cycling=true;
+  setInterval(()=>{ if(!cycling)return; ci=(ci+1)%cycle.length; fill.textContent=cycle[ci][0]; fill.classList.toggle('blue',cycle[ci][1]); },1900);
+
+  // the live thing: file your annoyance
+  const form=document.getElementById('ideaForm'), input=document.getElementById('ideaInput');
+  const count=document.getElementById('count'), wall=document.getElementById('wall');
+  let filed=2;
+  const tc=s=>s.trim().replace(/\s+/g,' ').replace(/^\w/,c=>c.toUpperCase());
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    const v=input.value.trim(); if(v.length<3){ input.focus(); return; }
+    cycling=false;
+    const t=tc(v);
+    fill.textContent=t; fill.classList.toggle('blue', filed%2===1);
+    filed++; count.textContent=filed;
+    const chip=document.createElement('span'); chip.className='lit'; chip.textContent=t; wall.prepend(chip);
+    input.value=''; input.placeholder='archivada — deja otra';
+    chip.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:450,easing:'cubic-bezier(.2,.7,.2,1)'});
+  });
+  document.getElementById('jumpConsole').addEventListener('click',()=>setTimeout(()=>input.focus(),450));
+  document.getElementById('toConsole').addEventListener('click',()=>setTimeout(()=>input.focus(),450));
+
+  // masked headline reveal on load
+  window.addEventListener('load',()=>{
+    document.getElementById('heroH').animate(
+      [{opacity:0,transform:'translateY(26px)'},{opacity:1,transform:'none'}],
+      {duration:900,easing:'cubic-bezier(.2,.8,.2,1)',fill:'both'});
+  });
+
+  // section entrances — staggered per sibling
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in'); io.unobserve(e.target);}})},{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>{
+    const sibs=[...el.parentElement.querySelectorAll(':scope > .reveal')];
+    const i=sibs.indexOf(el);
+    if(i>0) el.style.transitionDelay=(i*80)+'ms';
+    io.observe(el);
+  });
+</script>
 </body>
 </html>
