@@ -131,6 +131,10 @@
   .screen .cta-mini{position:absolute; left:18px; right:18px; bottom:18px; text-align:center; background:var(--chip); color:#121214; border-radius:12px; padding:12px; font-weight:600; font-size:14px}
   .screen .spark{display:flex; align-items:flex-end; gap:6px; height:52px; margin:2px 0 14px}
   .screen .spark i{flex:1; background:var(--chip); border-radius:3px 3px 0 0; display:block}
+  /* real captures of the live apps */
+  .screen.shot{padding:0; background:#141417}
+  .screen.shot img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:top center}
+  .screen.shot.center img{object-position:center}
 
   /* principles — filled surfaces, no lines, no eyebrows */
   .principles{display:grid; gap:14px}
@@ -277,15 +281,8 @@
 
     <article class="exhibit">
       <div class="art reveal">
-        <div class="screen" data-ui style="--chip:var(--blue)">
-          <div class="st-top"><span>Jornada 16</span><span>12 jugando</span></div>
-          <div class="st-h">La porra de la oficina</div>
-          <div class="st-sub">sin el grupo de WhatsApp</div>
-          <div class="spark" aria-hidden="true"><i style="height:42%"></i><i style="height:66%"></i><i style="height:54%"></i><i style="height:88%"></i><i style="height:70%"></i><i style="height:100%"></i></div>
-          <div class="row"><span><b>Tú</b> · 14 pts</span><span class="pill">1º</span></div>
-          <div class="row"><span>Caro · 13 pts</span><span style="color:var(--dim)">2º</span></div>
-          <div class="row"><span>Beto · 11 pts</span><span style="color:var(--dim)">3º</span></div>
-          <div class="cta-mini">Pon tu pronóstico</div>
+        <div class="screen shot" data-ui style="--chip:var(--blue)">
+          <img src="assets/quiniel.jpg" alt="QuinielApp en vivo: crea tu quiniela y reta a tu banda" loading="lazy">
         </div>
       </div>
       <div class="meta reveal">
@@ -298,21 +295,15 @@
 
     <article class="exhibit flip">
       <div class="art reveal">
-        <div class="screen" data-ui style="--chip:var(--lime)">
-          <div class="st-top"><span>card</span><span>·</span></div>
-          <div class="big-num">AM</div>
-          <div class="st-sub">Una Compañía Que Hace ___</div>
-          <div class="row"><span>Compartir</span><span class="pill">NFC</span></div>
-          <div class="row"><span>Guardar contacto</span><span style="color:var(--dim)">vCard</span></div>
-          <div class="row"><span>Links</span><span style="color:var(--dim)">3</span></div>
-          <div class="cta-mini">Tócame</div>
+        <div class="screen shot center" data-ui style="--chip:var(--lime)">
+          <img src="assets/card.png" alt="Card en vivo: tarjeta de presentación con QR para guardar en tu Wallet" loading="lazy">
         </div>
       </div>
       <div class="meta reveal">
         <h3>Card</h3>
-        <div class="status">en construcción · card.ucqh.app</div>
+        <div class="status"><span class="live">● en vivo</span> · card.ucqh.app</div>
         <p>Tu tarjeta de presentación, sin tarjeta. Se comparte con un toque y tu contacto queda guardado del otro lado. Un link que se actualiza solo, en vez de cien tarjetas muertas en un cajón.</p>
-        <a class="mlink" href="https://card.ucqh.app" target="_blank" rel="noopener">Ver el avance →</a>
+        <a class="mlink" href="https://card.ucqh.app" target="_blank" rel="noopener">Abrir card.ucqh.app →</a>
       </div>
     </article>
 
@@ -412,7 +403,7 @@
         <a href="merch.html">merch</a>
         <span>Lo hacemos antes de contarlo.</span>
       </div>
-      <p class="credits">Ilustraciones dibujadas en código (ad-hoc), en la paleta de UCQH. Las pantallas de las apps están dibujadas; sustituir por capturas reales de QuinielApp y Card.</p>
+      <p class="credits">Ilustraciones de fondo dibujadas en código (ad-hoc), en la paleta de UCQH. Las pantallas de QuinielApp y Card son capturas reales de las apps en vivo.</p>
     </div>
   </footer>
 
