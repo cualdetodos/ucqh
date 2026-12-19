@@ -1,0 +1,5 @@
+# robots.txt — ucqh.app
+User-agent: *
+Allow: /
+
+Sitemap: https://ucqh.app/sitemap.xml
