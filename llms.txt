@@ -1,0 +1,17 @@
+# UCQH — Una Compañía Que Hace ___
+
+> Estudio indie que hace apps pequeñas para los problemas cotidianos que todos tienen y nadie resuelve. Una app, un problema, resuelto completo. Primero se hace, luego se cuenta: si está en la página, ya funciona.
+
+## Apps en vivo
+- [QuinielApp](https://quiniel.app/): la quiniela entre amigos sin llevar la cuenta a mano. Pronostica y ella suma, ordena y te recuerda quién va ganando.
+- [Card](https://card.ucqh.app/): tu tarjeta de presentación sin tarjeta. Se comparte con un toque (QR) y queda guardada en Apple Wallet o Google Wallet del otro lado.
+
+## Cómo trabajamos
+- Primero se hace, luego se cuenta: sin teasers ni lista de espera.
+- Una app, un problema: no hacemos suites; cada app resuelve una sola cosa.
+- Lo chiquito también cuenta: los problemas que das por hecho hasta que algo los quita.
+- La tecnología va por dentro: por fuera, algo que abres y usas sin manual.
+
+## Contacto
+- Email: hola@ucqh.app
+- Propón la app que falta en la consola de ideas de https://ucqh.app/
